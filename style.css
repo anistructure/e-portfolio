@@ -1,0 +1,2235 @@
+/* =========================================================
+   EDITORIAL PORTFOLIO 2026 THEME — INSPIRED BY EMMA BROOKS
+   Clean, Human, Flat Aesthetic (Zero Neon / Zero AI Glow)
+========================================================= */
+:root {
+    --cream: #faf9f0;
+    --cream-card: #f2f3e8;
+    --sage: #e6e7db;
+    --grey-soft: #d9dadb;
+    --charcoal: #2e2f30;
+    --charcoal-soft: #434446;
+    --blue: #1d6cb0;
+    --blue-light: #e7f0f8;
+    --text-main: #2e2f30;
+    --text-muted: #5a5c5e;
+    --white: #ffffff;
+    --line: #c9cac4;
+    --line-dark: #4f5153;
+}
+
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: "Plus Jakarta Sans", "Segoe UI", system-ui, sans-serif;
+    background-color: var(--cream);
+    color: var(--text-main);
+    line-height: 1.7;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: var(--blue);
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+p {
+    color: var(--text-muted);
+    margin-bottom: 14px;
+}
+
+h1, h2, h3, h4, h5 {
+    font-family: "Space Grotesk", "Plus Jakarta Sans", sans-serif;
+    color: var(--charcoal);
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+::selection {
+    background: var(--charcoal);
+    color: var(--cream);
+}
+
+#network {
+    display: none;
+}
+
+/* ================= HEADER & NAVBAR ================= */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: var(--cream);
+    border-bottom: 1px solid var(--charcoal);
+}
+
+.navbar {
+    max-width: 1440px;
+    margin: auto;
+    padding: 16px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.logo {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: var(--charcoal);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: var(--blue);
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 0;
+}
+
+.nav-links a {
+    color: var(--charcoal);
+    font-size: 0.82rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    position: relative;
+    transition: opacity 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--blue);
+}
+
+.nav-links a.active::after {
+    content: "";
+    position: absolute;
+    bottom: -6px;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: var(--blue);
+}
+
+.theme-toggle {
+    background: var(--charcoal);
+    border: 1px solid var(--charcoal);
+    color: var(--cream);
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    white-space: nowrap;
+    transition: 0.2s ease;
+}
+
+.theme-toggle:hover {
+    background: var(--blue);
+    border-color: var(--blue);
+}
+
+#menu-toggle {
+    display: none;
+    border: 1px solid var(--charcoal);
+    background: transparent;
+    border-radius: 6px;
+    padding: 5px 12px;
+    color: var(--charcoal);
+    font-size: 1.4rem;
+}
+
+/* ================= CONTAINER ================= */
+.container {
+    width: 90%;
+    max-width: 1260px;
+    margin: auto;
+}
+
+/* ================= HERO (EDITORIAL COVER) ================= */
+.hero {
+    min-height: 580px;
+    display: grid;
+    grid-template-columns: 1.25fr 0.95fr;
+    align-items: center;
+    gap: 56px;
+    padding: 64px 0;
+    border-bottom: 1px solid var(--charcoal);
+}
+
+.status-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--sage);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 6px 14px;
+    font-size: 0.72rem;
+    color: var(--charcoal);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 22px;
+}
+
+.status-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--blue);
+}
+
+.hero h1 {
+    font-size: clamp(2.9rem, 5.5vw, 5.2rem);
+    font-weight: 800;
+    line-height: 1.02;
+    letter-spacing: -0.04em;
+    margin-bottom: 20px;
+    color: var(--charcoal);
+}
+
+.hero h1 span {
+    color: var(--blue);
+}
+
+.hero-description {
+    font-size: 1.12rem;
+    font-weight: 600;
+    color: var(--charcoal);
+}
+
+.hero-intro {
+    max-width: 540px;
+    color: var(--text-muted);
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 26px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    letter-spacing: 0.03em;
+    transition: 0.2s ease;
+}
+
+.btn.primary {
+    background: var(--charcoal);
+    color: var(--cream);
+    border: 1px solid var(--charcoal);
+}
+
+.btn.primary:hover {
+    background: var(--blue);
+    border-color: var(--blue);
+}
+
+.btn.secondary {
+    background: transparent;
+    border: 1px solid var(--charcoal);
+    color: var(--charcoal);
+}
+
+.btn.secondary:hover {
+    background: var(--sage);
+}
+
+.course-label {
+    font-size: 0.74rem;
+    color: var(--text-muted);
+    margin-top: 24px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+/* Security Panel — Charcoal Metric Card Style */
+.security-panel {
+    position: relative;
+    background: var(--charcoal);
+    color: var(--cream);
+    border-radius: 24px;
+    padding: 28px;
+    border: 1px solid var(--charcoal);
+}
+
+.panel-header {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: var(--grey-soft);
+    padding-bottom: 14px;
+    border-bottom: 1px solid var(--line-dark);
+}
+
+.shield {
+    display: block;
+    width: 78%;
+    max-width: 290px;
+    margin: 22px auto;
+}
+
+.security-caption {
+    text-align: center;
+    font-family: "Space Grotesk", sans-serif;
+    letter-spacing: 0.16em;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--cream);
+    margin-bottom: 18px;
+}
+
+.system-info {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.system-info span {
+    background: var(--charcoal-soft);
+    border: 1px solid var(--line-dark);
+    padding: 5px 11px;
+    border-radius: 999px;
+    font-size: 0.68rem;
+    color: var(--cream);
+}
+
+/* ================= SECTIONS & HEADINGS ================= */
+.portfolio-section {
+    padding: 72px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.section-heading {
+    margin-bottom: 36px;
+}
+
+.section-number {
+    display: inline-block;
+    font-family: "Space Grotesk", sans-serif;
+    color: var(--blue);
+    font-size: 0.76rem;
+    font-weight: 800;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.section-heading h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    margin-bottom: 10px;
+}
+
+.section-heading p {
+    font-size: 1rem;
+    color: var(--text-muted);
+    max-width: 680px;
+    margin-bottom: 0;
+}
+
+.subheading {
+    margin-top: 40px;
+    margin-bottom: 20px;
+    font-size: 1.45rem;
+}
+
+/* ================= GRIDS ================= */
+.grid { display: grid; gap: 22px; }
+.two-columns { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.three-columns { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+/* ================= VARIETY OF CARDS (EDITORIAL STYLE) ================= */
+/* Standard Sage Card */
+.card,
+.sc-reason-card,
+.future-overview-item,
+.career-goal-card,
+.roadmap-outcome {
+    background: var(--sage);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 28px;
+    color: var(--charcoal);
+    transition: transform 0.25s ease;
+}
+
+.card:hover,
+.future-overview-item:hover {
+    transform: translateY(-4px);
+}
+
+/* Grey Soft Editorial Cards */
+.sc-info-card,
+.sc-responsibility-card,
+.future-skill-summary-card,
+.dean-certificate {
+    background: var(--grey-soft);
+    border: 1px solid #c5c6c8;
+    border-radius: 20px;
+    padding: 26px;
+    color: var(--charcoal);
+}
+
+/* Clean White Minimal Border Cards */
+.future-development-card,
+.sc-network-card,
+.reflection-card {
+    background: var(--white);
+    border: 1px solid var(--charcoal);
+    border-radius: 20px;
+    padding: 30px;
+    color: var(--charcoal);
+}
+
+/* Charcoal High-Contrast Cards (like Key Metrics / Contact Me!) */
+.sc-conclusion-card,
+.future-conclusion {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 32px;
+    margin-top: 40px;
+    border-radius: 20px;
+    background: var(--charcoal);
+    color: var(--cream);
+}
+
+.sc-conclusion-card h3,
+.future-conclusion h3 {
+    color: var(--cream) !important;
+    margin-bottom: 10px;
+}
+
+.sc-conclusion-card p,
+.future-conclusion p {
+    color: var(--grey-soft) !important;
+    margin: 0;
+}
+
+/* ================= ABOUT ME ================= */
+.about-header {
+    display: grid;
+    grid-template-columns: 280px minmax(0, 1fr);
+    align-items: center;
+    gap: 38px;
+    margin-bottom: 24px;
+}
+
+.profile-avatar {
+    width: 280px;
+    height: 280px;
+    border-radius: 20px;
+    border: 1px solid var(--charcoal);
+    overflow: hidden;
+    background: var(--grey-soft);
+}
+
+.profile-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.blue-text { color: var(--blue); font-weight: 700; }
+
+.tags, .career-tags, .sc-interest-tags, .future-keyword-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.tags span,
+.career-tags span,
+.sc-interest-tags span,
+.future-keyword-row span {
+    background: var(--cream);
+    border: 1px solid var(--charcoal);
+    color: var(--charcoal);
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.education-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin: 18px 0;
+}
+
+.education-item {
+    padding: 20px;
+    background: var(--cream);
+    border: 1px solid var(--charcoal);
+    border-radius: 16px;
+}
+
+.education-year, .education-cgpa {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: var(--blue);
+    color: var(--white);
+    font-size: 0.74rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+/* ================= SECTION B — VARIED CAREER CARDS ================= */
+.career-intro {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 24px 28px;
+    margin-bottom: 28px;
+    background: var(--blue);
+    color: var(--white);
+    border-radius: 20px;
+}
+.career-intro h3 { color: var(--white) !important; margin-bottom: 4px; }
+.career-intro p { color: #e7f0f8 !important; margin: 0; }
+
+.career-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    align-items: stretch;
+}
+
+.career-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 24px;
+    border-radius: 20px;
+    border: 1px solid var(--charcoal);
+    background: var(--white);
+    transition: transform 0.25s ease;
+}
+
+.career-card:nth-child(2) {
+    background: var(--sage);
+    border-color: var(--line);
+}
+
+.career-card:nth-child(3) {
+    background: var(--grey-soft);
+    border-color: #c5c6c8;
+}
+
+.career-card:hover { transform: translateY(-5px); }
+
+.career-image {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    border-radius: 14px;
+    margin-bottom: 18px;
+    border: 1px solid rgba(46, 47, 48, 0.2);
+}
+
+.career-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.career-label {
+    display: inline-block;
+    color: var(--blue);
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.career-detail {
+    padding: 14px 0;
+    border-top: 1px solid var(--charcoal);
+}
+
+.career-progression {
+    margin-top: 12px;
+    padding: 16px;
+    background: var(--charcoal);
+    border-radius: 14px;
+}
+
+.career-progression h4 { color: var(--cream) !important; margin-top: 0; }
+.career-steps { display: flex; flex-direction: column; gap: 6px; text-align: center; }
+.career-steps > div {
+    padding: 7px;
+    border-radius: 8px;
+    background: var(--charcoal-soft);
+    color: var(--cream);
+    font-size: 0.78rem;
+    font-weight: 600;
+}
+
+.section-note { font-size: 0.82rem; margin-top: 20px; color: var(--text-muted); }
+
+/* ================= HERO BANNERS (SECTION C, D & G — CLASSIC BLUE) ================= */
+.sc-hero-card,
+.future-intro-card,
+.reflection-banner {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1.35fr 0.9fr;
+    align-items: center;
+    gap: 28px;
+    padding: 42px;
+    border-radius: 24px;
+    background: var(--blue);
+    color: var(--white);
+    overflow: hidden;
+}
+
+.sc-hero-card { padding-bottom: 0; }
+.sc-hero-content { padding-bottom: 32px; z-index: 2; }
+
+.sc-eyebrow, .future-eyebrow, .reflection-tag {
+    display: inline-block;
+    color: #dbeafe;
+    font-size: 0.74rem;
+    font-weight: 700;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.sc-hero-content h3,
+.future-intro-text h3,
+.reflection-banner h3 {
+    color: var(--white) !important;
+    font-size: clamp(1.8rem, 3.6vw, 2.6rem);
+    margin-bottom: 14px;
+}
+
+.sc-hero-content p,
+.future-intro-text p,
+.reflection-banner p {
+    color: #e7f0f8 !important;
+    font-size: 0.96rem;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+.sc-hero-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+.sc-hero-tags span {
+    padding: 6px 13px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    background: rgba(255, 255, 255, 0.14);
+    color: var(--white);
+    font-size: 0.76rem;
+    font-weight: 600;
+}
+
+.sc-hero-footer {
+    grid-column: 1 / -1;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    padding: 18px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+}
+.sc-hero-footer strong { color: var(--white); font-size: 1.45rem; }
+.sc-hero-footer span { color: #dbeafe; font-size: 0.85rem; }
+
+/* Orbit & 280px Robot Circles */
+.sc-hero-visual, .future-intro-visual, .reflection-banner-visual {
+    position: relative;
+    min-height: 310px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.sc-orbit, .future-circle, .reflection-circle {
+    position: absolute;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    border-radius: 50%;
+    pointer-events: none;
+}
+.sc-orbit-one, .future-circle-one, .circle-one { width: 320px; height: 320px; }
+.sc-orbit-two, .future-circle-two, .circle-two { width: 350px; height: 350px; border-style: dashed; }
+
+.sc-floating-icon, .future-small-icon {
+    position: absolute;
+    z-index: 3;
+    font: 700 11px/1 Consolas, monospace;
+    color: var(--charcoal);
+    background: var(--grey-soft);
+    padding: 6px 10px;
+    border-radius: 999px;
+}
+.sc-float-one, .future-icon-one { top: 14px; right: 8%; }
+.sc-float-two, .future-icon-two { bottom: 24px; right: 2%; }
+.sc-float-three, .future-icon-three { bottom: 20px; left: 4%; }
+
+.sc-shield,
+.future-main-icon,
+.reflection-shield {
+    width: 280px !important;
+    height: 280px !important;
+    min-width: 280px !important;
+    min-height: 280px !important;
+    max-width: 280px !important;
+    max-height: 280px !important;
+    border-radius: 50% !important;
+    background: var(--white) !important;
+    border: 4px solid var(--grey-soft) !important;
+    overflow: hidden !important;
+    padding: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    position: relative !important;
+    z-index: 2 !important;
+}
+
+.sc-shield video, .future-main-icon video, .reflection-shield video, .orbit-robot {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    border-radius: 50% !important;
+    display: block !important;
+}
+
+/* ================= INNER SECTIONS (C, D, E, F, G) ================= */
+.sc-section-intro, .future-section-heading { margin: 44px 0 20px; }
+.sc-mini-label, .future-label { color: var(--blue); font-size: 0.74rem; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; }
+.sc-reason-card { display: flex; gap: 20px; align-items: flex-start; position: relative; }
+.sc-reason-number { position: absolute; right: 22px; bottom: -14px; color: rgba(46, 47, 48, 0.08); font-size: 5.5rem; font-weight: 900; pointer-events: none; }
+.sc-two-column { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+.sc-card-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; }
+.sc-card-label { color: var(--blue); font-size: 0.7rem; font-weight: 800; letter-spacing: 0.1em; }
+.sc-academic-highlight { display: flex; align-items: center; gap: 14px; padding: 14px; margin-top: 16px; border-radius: 12px; background: var(--cream); border: 1px solid var(--charcoal); }
+.sc-academic-highlight div { display: flex; flex-direction: column; gap: 2px; }
+.sc-academic-highlight strong { color: var(--charcoal); font-size: 0.86rem; }
+.sc-academic-highlight small { color: var(--text-muted); font-size: 0.76rem; }
+
+.sc-network-heading { display: flex; align-items: center; gap: 16px; margin-bottom: 22px; }
+.sc-network-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.sc-network-item { padding: 18px; border-radius: 14px; background: var(--sage); border: 1px solid var(--line); }
+.sc-network-item h5 { color: var(--charcoal); font-size: 0.94rem; margin: 12px 0 6px; }
+.sc-network-item p { font-size: 0.82rem; margin: 0; }
+.sc-network-note { display: flex; gap: 12px; align-items: center; padding: 16px 18px; margin-top: 20px; border-radius: 12px; background: var(--blue-light); border: 1px solid var(--blue); }
+.sc-network-note p { color: var(--charcoal); font-size: 0.88rem; margin: 0; }
+
+.sc-responsibility-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.sc-responsibility-card { position: relative; }
+.sc-responsibility-no { position: absolute; top: 20px; right: 20px; color: var(--blue); font-size: 0.82rem; font-weight: 800; }
+
+.future-highlight { display: inline-flex; align-items: center; gap: 10px; padding: 10px 16px; margin-top: 20px; border: 1px solid rgba(255,255,255,0.5); border-radius: 999px; background: rgba(255,255,255,0.14); color: var(--white); font-size: 0.84rem; }
+.future-overview { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin: 24px 0 40px; }
+.future-overview-item { display: flex; flex-direction: column; }
+.future-overview-item span { color: var(--blue); font-size: 0.8rem; font-weight: 900; margin-bottom: 8px; }
+.future-overview-item strong { color: var(--charcoal); font-size: 0.94rem; }
+.future-overview-item small { color: var(--text-muted); font-size: 0.76rem; margin-top: 6px; }
+.future-card-link { margin-top: 12px; font-size: 0.78rem; font-weight: 700; color: var(--blue); }
+
+.future-card-top { display: flex; justify-content: space-between; align-items: center; gap: 14px; margin-bottom: 16px; }
+.future-status { padding: 5px 12px; color: var(--white); font-size: 0.68rem; font-weight: 700; border-radius: 999px; background: var(--charcoal); }
+.future-impact-box, .future-skills-box { padding: 20px; margin-top: 14px; border-radius: 14px; background: var(--sage); border: 1px solid var(--line); }
+.future-box-heading { display: flex; align-items: center; gap: 14px; margin-bottom: 10px; }
+.future-box-heading h5 { color: var(--charcoal); font-size: 0.96rem; margin: 0; }
+.future-skills-box ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 22px; list-style: none; padding: 0; }
+.future-skills-box li { position: relative; padding-left: 18px; font-size: 0.86rem; color: var(--charcoal); }
+.future-skills-box li::before { content: "+"; font-weight: 800; color: var(--blue); position: absolute; left: 0; top: 0; }
+.future-skills-summary { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+
+/* Tables */
+.skill-item { display: flex; justify-content: space-between; align-items: center; padding: 13px 0; border-bottom: 1px solid var(--charcoal); font-size: 0.9rem; }
+.skill-item:last-child { border-bottom: none; }
+.level, .timeline-badge, .gap { display: inline-block; padding: 4px 11px; border-radius: 999px; font-size: 0.72rem; font-weight: 700; white-space: nowrap; }
+.level, .timeline-badge { background: var(--charcoal); color: var(--cream); }
+.level.foundational, .gap.moderate { background: #fef3c7; color: #92400e; }
+.level.beginner, .gap.major { background: #fee2e2; color: #b91c1c; }
+.gap.minor { background: #dcfce7; color: #166534; }
+
+.table-wrapper { width: 100%; overflow-x: auto; border: 1px solid var(--charcoal); border-radius: 16px; background: var(--white); }
+table { width: 100%; border-collapse: collapse; min-width: 820px; }
+th { background: var(--charcoal); color: var(--cream); text-align: left; padding: 16px; font-size: 0.84rem; }
+td { padding: 16px; border-bottom: 1px solid var(--line); font-size: 0.85rem; color: var(--charcoal); }
+tbody tr:nth-child(even) { background: var(--cream); }
+tbody tr:hover { background: var(--sage); }
+
+.career-goal-card, .roadmap-outcome { display: flex; align-items: flex-start; gap: 18px; margin: 26px 0; }
+
+/* Reflection */
+.reflection-heading, .commitment-top { display: flex; align-items: center; gap: 15px; padding-bottom: 18px; border-bottom: 1px solid var(--charcoal); }
+.reflection-point { display: flex; gap: 18px; padding: 20px 6px; border-bottom: 1px solid var(--line); }
+.reflection-point:last-child { border-bottom: none; }
+.reflection-point-number { width: 40px; height: 40px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; background: var(--charcoal); color: var(--cream); border-radius: 50%; font-weight: 800; font-size: 0.82rem; }
+.commitment { padding: 26px; margin-top: 22px; border-radius: 16px; background: var(--sage); border: 1px solid var(--line); }
+.commitment-footer { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.commitment-footer span { padding: 6px 12px; background: var(--charcoal); color: var(--cream); border-radius: 999px; font-size: 0.72rem; font-weight: 700; }
+.reflection-quote { display: flex; align-items: center; justify-content: center; gap: 12px; padding: 34px 15px 10px; text-align: center; }
+.reflection-quote span { color: var(--blue); font-size: 2rem; font-weight: 900; }
+.reflection-quote p { color: var(--charcoal); font-size: 1rem; font-weight: 700; font-style: italic; margin: 0; }
+
+/* Evidence & Dean's List */
+.evidence-placeholder { display: flex; align-items: center; justify-content: center; height: 150px; border-radius: 14px; background: var(--grey-soft); border: 1px dashed var(--charcoal); font-weight: 800; color: var(--charcoal); margin-bottom: 16px; }
+.dean-card { display: flex; flex-direction: column; }
+.dean-preview { position: relative; height: 130px; background: var(--cream); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; margin-bottom: 18px; }
+.dean-preview img { position: absolute; width: 31%; height: 130px; top: 12px; object-fit: contain; }
+.dean-preview img:nth-child(1) { left: 8%; transform: rotate(-15deg); z-index: 1; }
+.dean-preview img:nth-child(2) { left: 25%; transform: rotate(-5deg); z-index: 2; }
+.dean-preview img:nth-child(3) { left: 43%; transform: rotate(5deg); z-index: 3; }
+.dean-preview img:nth-child(4) { left: 60%; transform: rotate(15deg); z-index: 4; }
+.dean-count { position: absolute; bottom: 8px; right: 8px; z-index: 5; padding: 4px 10px; border-radius: 999px; background: var(--charcoal); color: var(--cream); font-size: 0.7rem; font-weight: 700; }
+.dean-view-btn { width: 100%; margin-top: auto; padding: 11px 14px; border-radius: 999px; background: var(--charcoal); color: var(--cream); border: none; font-size: 0.84rem; font-weight: 700; }
+.dean-view-btn:hover { background: var(--blue); }
+
+.reference-item { display: flex; gap: 18px; align-items: flex-start; padding: 18px 0; border-bottom: 1px solid var(--line); }
+.reference-item:last-child { border-bottom: none; }
+.reference-item > span { font-weight: 800; padding: 6px 12px; border-radius: 999px; background: var(--charcoal); color: var(--cream); font-size: 0.78rem; }
+
+/* Modal */
+.dean-modal { position: fixed; inset: 0; margin: auto; width: min(1100px, 94vw); max-height: 90vh; border: 1px solid var(--charcoal); border-radius: 20px; background: var(--cream); overflow-y: auto; }
+.dean-modal::backdrop { background: rgba(46, 47, 48, 0.7); }
+.dean-modal-content { padding: 30px; }
+.dean-modal-header { display: flex; justify-content: space-between; gap: 15px; margin-bottom: 24px; }
+.dean-close { width: 38px; height: 38px; border-radius: 50%; background: var(--charcoal); color: var(--cream); border: none; font-size: 1.4rem; }
+.dean-modal-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.dean-certificate img { width: 100%; height: 220px; object-fit: contain; background: var(--white); border-radius: 8px; margin: 10px 0; }
+.dean-full-btn { display: block; margin-top: auto; padding: 8px; text-align: center; border-radius: 999px; background: var(--charcoal); color: var(--cream); font-size: 0.76rem; font-weight: 700; }
+
+/* ================= LABEL & ICON FIX ================= */
+.future-box-heading span,
+.future-development-icon,
+.future-skill-summary-card > span,
+.future-conclusion-icon,
+.career-intro-icon,
+.sc-reason-icon,
+.sc-info-icon,
+.sc-graduation-icon,
+.sc-network-symbol,
+.sc-network-icon,
+.sc-responsibility-icon,
+.sc-conclusion-icon,
+.skills-icon,
+.reflection-icon,
+.reflection-heading-icon,
+.commitment-icon,
+.career-goal-icon,
+.outcome-icon {
+    width: auto !important;
+    min-width: fit-content !important;
+    height: auto !important;
+    padding: 5px 12px !important;
+    border-radius: 999px !important;
+    font-size: 0.7rem !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.08em !important;
+    white-space: nowrap !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    flex-shrink: 0 !important;
+    background: var(--charcoal) !important;
+    color: var(--cream) !important;
+    border: none !important;
+}
+
+/* ================= FOOTER & BACK TO TOP ================= */
+footer {
+    background: var(--charcoal);
+    color: var(--cream);
+    padding: 52px 20px;
+    text-align: center;
+}
+footer .logo { color: var(--cream); display: inline-block; margin-bottom: 14px; }
+footer p { color: var(--grey-soft); font-size: 0.86rem; margin-bottom: 8px; }
+.copyright { margin-top: 18px; color: #9ea0a2; }
+
+#back-to-top {
+    position: fixed; right: 24px; bottom: 24px; width: 44px; height: 44px;
+    border: none; border-radius: 50%; background: var(--charcoal); color: var(--cream);
+    font-size: 1.2rem; opacity: 0; visibility: hidden; transition: 0.25s; z-index: 999;
+}
+#back-to-top.visible { opacity: 1; visibility: visible; }
+
+/* ================= DARK MODE TOGGLE SUPPORT ================= */
+body.dark-mode {
+    background: #1a1b1c;
+    color: var(--cream);
+}
+body.dark-mode header { background: #1a1b1c; border-color: #3a3c3e; }
+body.dark-mode .logo, body.dark-mode .nav-links a, body.dark-mode h1, body.dark-mode h2, body.dark-mode h3, body.dark-mode h4 { color: var(--cream); }
+body.dark-mode .card, body.dark-mode .future-development-card, body.dark-mode .sc-network-card, body.dark-mode .reflection-card, body.dark-mode .career-card {
+    background: #252628; border-color: #3e4042; color: var(--cream);
+}
+body.dark-mode p, body.dark-mode li, body.dark-mode td { color: var(--grey-soft); }
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 1100px) {
+    #menu-toggle { display: block; }
+    .nav-links {
+        display: none; position: absolute; top: 100%; left: 0; right: 0;
+        background: var(--cream); padding: 24px; border-bottom: 1px solid var(--charcoal);
+        flex-direction: column; align-items: flex-start; gap: 16px;
+    }
+    .nav-links.open { display: flex; }
+    .three-columns, .career-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 820px) {
+    .hero, .sc-hero-card, .future-intro-card, .reflection-banner,
+    .about-header, .two-columns, .three-columns, .career-grid,
+    .sc-two-column, .sc-network-grid, .sc-responsibility-grid,
+    .future-overview, .future-skills-summary, .future-skills-box ul,
+    .education-list, .dean-modal-grid {
+        grid-template-columns: 1fr;
+    }
+    .sc-shield, .future-main-icon, .reflection-shield {
+        width: 220px !important; height: 220px !important;
+        min-width: 220px !important; min-height: 220px !important;
+        max-width: 220px !important; max-height: 220px !important;
+    }
+}
+/* =========================================================
+   ROBOT DI HERO (GANTI GAMBAR KUNCI)
+========================================================= */
+.hero-robot-wrap {
+    width: 260px;
+    height: 260px;
+    margin: 22px auto;
+    border-radius: 50%;
+    overflow: hidden;
+    background: #ffffff;
+    border: 4px solid #d9dadb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-robot {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Pastikan kalau masih ada sisa robot di About Me, ia kekal sembunyi */
+.robot-widget,
+.robot-bottom,
+.mini-robot {
+    display: none !important;
+}
+
+/* =========================================================
+   NEAT EDITORIAL TAGS — TECHNICAL & PERSONAL SKILLS
+========================================================= */
+.profile-card h4,
+.about-single-card h4 {
+    margin-top: 28px !important;
+    margin-bottom: 12px !important;
+    padding-bottom: 6px !important;
+    border-bottom: 1px solid #c9cac4 !important;
+    font-size: 0.78rem !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.12em !important;
+    text-transform: uppercase !important;
+    color: #5a5c5e !important;
+}
+
+.tags {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 10px !important;
+    margin: 0 0 10px 0 !important;
+}
+
+.tags span {
+    background: #ffffff !important;
+    border: 1px solid #c9cac4 !important;
+    color: #2e2f30 !important;
+    padding: 7px 15px !important;
+    border-radius: 8px !important; /* Segi empat lembut, lebih kemas dari bujur penuh */
+    font-size: 0.82rem !important;
+    font-weight: 600 !important;
+    transition: all 0.2s ease !important;
+}
+
+.tags span:hover {
+    background: #2e2f30 !important;
+    border-color: #2e2f30 !important;
+    color: #faf9f0 !important;
+    transform: translateY(-2px);
+}
+/* =========================================================
+   SECTION B — FULL-WIDTH STACKED EDITORIAL CARDS (CARD IN CARD)
+========================================================= */
+.career-grid {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 28px !important;
+    width: 100% !important;
+}
+
+.career-card {
+    display: grid !important;
+    grid-template-columns: 280px minmax(0, 1fr) !important;
+    gap: 26px !important;
+    align-items: start !important;
+    padding: 28px !important;
+    border-radius: 22px !important;
+    border: 1px solid var(--charcoal) !important;
+    background: var(--white) !important;
+    height: auto !important;
+}
+
+/* Variasi warna lembut antara 3 kad */
+.career-card:nth-child(2) {
+    background: var(--sage) !important;
+    border-color: var(--line) !important;
+}
+
+.career-card:nth-child(3) {
+    background: var(--grey-soft) !important;
+    border-color: #c5c6c8 !important;
+}
+
+/* Gambar kerjaya di sebelah kiri (atas) */
+.career-card .career-image {
+    width: 100% !important;
+    height: 220px !important;
+    margin: 0 !important;
+    border-radius: 16px !important;
+    overflow: hidden !important;
+    border: 1px solid rgba(46, 47, 48, 0.25) !important;
+    background: var(--cream) !important;
+}
+
+.career-card .career-image img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    display: block !important;
+}
+
+/* Bahagian teks / visual header lama dirapikan */
+.career-card .career-visual {
+    grid-column: 1 / 2 !important;
+    height: auto !important;
+    min-height: 0 !important;
+    padding: 18px !important;
+    border-radius: 16px !important;
+    background: var(--cream) !important;
+    border: 1px solid var(--line) !important;
+    text-align: center !important;
+}
+
+/* Bahagian kandungan sebelah kanan dibuat grid 2 lajur (card dalam card) */
+.career-card .career-content {
+    grid-column: 2 / -1 !important;
+    padding: 0 !important;
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 14px !important;
+}
+
+/* Tajuk & ringkasan ambil lebar penuh kanan */
+.career-card .career-label,
+.career-card .career-content > h3,
+.career-card .career-summary {
+    grid-column: 1 / -1 !important;
+    margin: 0 !important;
+}
+
+.career-card .career-summary {
+    min-height: auto !important;
+    padding-bottom: 12px !important;
+    border-bottom: 1px solid var(--line) !important;
+}
+
+/* Sub-card (Card dalam Card) untuk setiap bahagian */
+.career-card .career-detail {
+    background: var(--cream) !important;
+    border: 1px solid var(--line) !important;
+    border-radius: 14px !important;
+    padding: 16px 18px !important;
+    margin: 0 !important;
+}
+
+.career-card .career-detail h4 {
+    margin: 0 0 10px 0 !important;
+    font-size: 0.78rem !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.08em !important;
+    text-transform: uppercase !important;
+    color: var(--blue) !important;
+}
+
+.career-card .career-detail ul {
+    margin: 0 !important;
+    padding-left: 18px !important;
+}
+
+.career-card .career-detail li {
+    font-size: 0.84rem !important;
+    line-height: 1.55 !important;
+    margin-bottom: 4px !important;
+}
+
+/* Tag kemahiran lebih kemas */
+.career-card .career-tags {
+    gap: 6px !important;
+    margin-top: 4px !important;
+}
+
+.career-card .career-tags span {
+    background: var(--white) !important;
+    border: 1px solid var(--line) !important;
+    color: var(--charcoal) !important;
+    border-radius: 8px !important;
+    padding: 5px 10px !important;
+    font-size: 0.76rem !important;
+}
+
+/* Career Progression bar melintang di bawah */
+.career-card .career-progression {
+    grid-column: 1 / -1 !important;
+    background: var(--charcoal) !important;
+    border-radius: 14px !important;
+    padding: 18px 20px !important;
+    margin: 4px 0 0 0 !important;
+}
+
+.career-card .career-progression h4 {
+    color: var(--cream) !important;
+    margin: 0 0 12px 0 !important;
+    font-size: 0.78rem !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.1em !important;
+}
+
+.career-card .career-steps {
+    display: flex !important;
+    flex-direction: row !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    gap: 8px !important;
+}
+
+.career-card .career-steps > div {
+    flex: 1 1 150px !important;
+    background: var(--charcoal-soft) !important;
+    color: var(--cream) !important;
+    border: 1px solid var(--line-dark) !important;
+    padding: 10px 12px !important;
+    border-radius: 10px !important;
+    font-size: 0.78rem !important;
+}
+
+.career-card .career-steps > span {
+    color: var(--grey-soft) !important;
+    transform: rotate(-90deg);
+}
+
+/* Mobile / Skrin kecil */
+@media (max-width: 900px) {
+    .career-card {
+        grid-template-columns: 1fr !important;
+    }
+
+    .career-card .career-visual,
+    .career-card .career-content {
+        grid-column: 1 / -1 !important;
+    }
+
+    .career-card .career-content {
+        grid-template-columns: 1fr !important;
+    }
+
+    .career-card .career-steps {
+        flex-direction: column !important;
+    }
+
+    .career-card .career-steps > span {
+        transform: none !important;
+    }
+}
+
+/* =========================================================
+   JARAK ANTARA KAD DI SECTION C (MY MOTIVATION)
+========================================================= */
+.sc-reason-card {
+    margin-bottom: 24px !important;
+}
+
+.sc-two-column {
+    gap: 24px !important;
+    margin-bottom: 24px !important;
+}
+
+/* Buang nombor besar "01" di kanan hujung kad Why GRC Analyst */
+.sc-reason-number {
+    display: none !important;
+}
+
+/* =========================================================
+   HIDUPKAN KAD MY COMPETENCY GAP REFLECTION
+========================================================= */
+.reflection-card {
+    background: var(--sage) !important;
+    border: 1px solid var(--line) !important;
+    border-left: 6px solid var(--blue) !important;
+    border-radius: 20px !important;
+    padding: 34px 38px !important;
+    margin-top: 28px !important;
+}
+
+/* Header lebih menonjol & kemas */
+.reflection-heading {
+    border-bottom: 1px solid var(--charcoal) !important;
+    padding-bottom: 18px !important;
+    margin-bottom: 22px !important;
+}
+
+/* Label GAP tukar ke biru klasik */
+.reflection-heading-icon,
+.reflection-icon {
+    background: var(--blue) !important;
+    color: #ffffff !important;
+    padding: 6px 14px !important;
+}
+
+.reflection-heading span {
+    color: var(--blue) !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.1em !important;
+    font-size: 0.76rem !important;
+}
+
+.reflection-heading h3 {
+    color: var(--charcoal) !important;
+    font-size: 1.45rem !important;
+    margin-top: 2px !important;
+}
+
+/* Jarak antara perenggan lebih hidup & mudah dibaca */
+.reflection-card p {
+    color: #2e2f30 !important;
+    font-size: 0.96rem !important;
+    line-height: 1.8 !important;
+    margin-bottom: 16px !important;
+}
+
+.reflection-card p:last-child {
+    margin-bottom: 0 !important;
+}
+
+/* =========================================================
+   AUTO DARK MODE — SEMUA KAD, TAG, TABLE & TEKS
+========================================================= */
+body.dark-mode {
+    --cream: #18191b;
+    --cream-card: #202225;
+    --sage: #232629;
+    --grey-soft: #2a2d31;
+    --white: #232528;
+    --text-main: #f0f0eb;
+    --text-muted: #b5b8bd;
+    --line: #3b3e42;
+    --line-dark: #4f5257;
+    background-color: var(--cream) !important;
+    color: var(--text-main) !important;
+}
+
+/* Header & Navbar */
+body.dark-mode header {
+    background: #18191b !important;
+    border-bottom-color: #3b3e42 !important;
+}
+
+body.dark-mode .logo,
+body.dark-mode .nav-links a,
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode h5,
+body.dark-mode strong,
+body.dark-mode .hero-description {
+    color: #f0f0eb !important;
+}
+
+body.dark-mode .nav-links a:hover,
+body.dark-mode .nav-links a.active {
+    color: #60a5fa !important;
+}
+
+/* Butang & Badge */
+body.dark-mode .btn.secondary {
+    border-color: #f0f0eb !important;
+    color: #f0f0eb !important;
+}
+
+body.dark-mode .btn.secondary:hover {
+    background: #2a2d31 !important;
+}
+
+body.dark-mode .tags span,
+body.dark-mode .career-tags span,
+body.dark-mode .sc-interest-tags span,
+body.dark-mode .future-keyword-row span {
+    background: #2d3035 !important;
+    border-color: #46494f !important;
+    color: #f0f0eb !important;
+}
+
+/* Kad & Sub-card (Section A–H) */
+body.dark-mode .card,
+body.dark-mode .career-card,
+body.dark-mode .career-card:nth-child(2),
+body.dark-mode .career-card:nth-child(3),
+body.dark-mode .career-card .career-visual,
+body.dark-mode .career-card .career-detail,
+body.dark-mode .sc-reason-card,
+body.dark-mode .sc-info-card,
+body.dark-mode .sc-responsibility-card,
+body.dark-mode .sc-network-card,
+body.dark-mode .sc-network-item,
+body.dark-mode .sc-academic-highlight,
+body.dark-mode .future-development-card,
+body.dark-mode .future-overview-item,
+body.dark-mode .future-impact-box,
+body.dark-mode .future-skills-box,
+body.dark-mode .future-skill-summary-card,
+body.dark-mode .reflection-card,
+body.dark-mode .commitment,
+body.dark-mode .education-item,
+body.dark-mode .dean-certificate {
+    background: #232528 !important;
+    border-color: #3b3e42 !important;
+    color: #f0f0eb !important;
+}
+
+body.dark-mode .reflection-card {
+    border-left: 6px solid #3b82f6 !important;
+}
+
+body.dark-mode .reflection-card p,
+body.dark-mode p,
+body.dark-mode li,
+body.dark-mode td,
+body.dark-mode .future-skills-box li {
+    color: #d1d5db !important;
+}
+
+body.dark-mode .sc-network-note {
+    background: #1e293b !important;
+    border-color: #3b82f6 !important;
+}
+
+/* Table */
+body.dark-mode .table-wrapper,
+body.dark-mode table {
+    background: #232528 !important;
+    border-color: #3b3e42 !important;
+}
+
+body.dark-mode tbody tr:nth-child(even) {
+    background: #1d1f22 !important;
+}
+
+body.dark-mode tbody tr:hover {
+    background: #2c2f33 !important;
+}
+
+/* Modal Dean's List */
+body.dark-mode .dean-modal {
+    background: #1e2022 !important;
+    border-color: #3b3e42 !important;
+}
+
+/* =========================================================
+   PAKSA SEMUA NOMBOR & TEKS GELAP JADI PUTIH (DARK MODE)
+========================================================= */
+body.dark-mode main [class*="number"],
+body.dark-mode main [class*="num"],
+body.dark-mode main [class*="step"],
+body.dark-mode main [class*="count"],
+body.dark-mode main [class*="index"],
+body.dark-mode main [class*="phase"],
+body.dark-mode main [class*="year"],
+body.dark-mode main [class*="label"] {
+    color: #f0f0eb !important;
+}
+
+/* Pastikan warna teks lalai dalam semua kad adalah putih */
+body.dark-mode main .card,
+body.dark-mode main .card * {
+    --charcoal: #f0f0eb;
+}
+
+/* Kecualikan butang/badge biru yang memang perlu teks putih */
+body.dark-mode main .btn.primary,
+body.dark-mode main .career-progression {
+    color: #ffffff !important;
+}
+/* =========================================================
+   BETULKAN BULATAN NOMBOR, LABEL ACTION & PILL DI DARK MODE
+========================================================= */
+/* 1. Bulatan nombor 01, 02, 03, 04 (My Learning Journey) */
+body.dark-mode .reflection-card [class*="num"],
+body.dark-mode .reflection-card [class*="number"],
+body.dark-mode .reflection-card [class*="step"],
+body.dark-mode .learning-item [class*="num"],
+body.dark-mode .learning-item [class*="number"],
+body.dark-mode .reflection-item span:first-child {
+    background: #1d6cb0 !important; /* Biru klasik */
+    color: #ffffff !important;      /* Nombor putih */
+    border: none !important;
+}
+
+/* 2. Badge "ACTION" & tag bawah My Personal Commitment */
+body.dark-mode .commitment [class*="badge"],
+body.dark-mode .commitment [class*="icon"],
+body.dark-mode .commitment [class*="label"] {
+    background: #1d6cb0 !important;
+    color: #ffffff !important;
+}
+
+body.dark-mode .commitment .tags span,
+body.dark-mode .commitment-tags span,
+body.dark-mode .commitment span {
+    background: #2d3035 !important;
+    color: #f0f0eb !important;
+    border: 1px solid #46494f !important;
+}
+
+/* =========================================================
+   PUTIHKAN SEMUA NOMBOR DALAM DARK MODE
+========================================================= */
+body.dark-mode .career-number,
+body.dark-mode .sc-number,
+body.dark-mode .step-number,
+body.dark-mode .timeline-number,
+body.dark-mode .roadmap-number,
+body.dark-mode .section-number,
+body.dark-mode .card-number,
+body.dark-mode .panel-header span,
+body.dark-mode .number,
+body.dark-mode .num {
+    color: #ffffff !important;
+}
+
+/* Jika ada nombor dalam bulatan / badge gelap */
+body.dark-mode .sc-academic-highlight .cs-badge,
+body.dark-mode .dean-badge,
+body.dark-mode .status-badge {
+    color: #ffffff !important;
+}
+
+/* =========================================================
+   BETULKAN WARNA HEADER JADUAL (TH) DI DARK MODE
+========================================================= */
+body.dark-mode table th,
+body.dark-mode table thead th,
+body.dark-mode thead tr {
+    background: #2c2f33 !important;
+    color: #f0f0eb !important;
+    border-bottom: 1px solid #46494f !important;
+}
+
+/* =========================================================
+   UNIVERSAL AUTO DARK MODE (SAPU BERSIH SEMUA BAHAGIAN)
+========================================================= */
+body.dark-mode {
+    --cream: #18191b !important;
+    --cream-card: #202225 !important;
+    --sage: #232629 !important;
+    --grey-soft: #2a2d31 !important;
+    --white: #232528 !important;
+    --charcoal: #f0f0eb !important;
+    --charcoal-soft: #2d3035 !important;
+    --text-main: #f0f0eb !important;
+    --text-muted: #b5b8bd !important;
+    --line: #3b3e42 !important;
+    --line-dark: #4f5257 !important;
+    background-color: #18191b !important;
+    color: #f0f0eb !important;
+}
+
+/* 1. Semua teks asas di seluruh halaman jadi putih/kelabu cerah */
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4,
+body.dark-mode h5,
+body.dark-mode h6,
+body.dark-mode p,
+body.dark-mode li,
+body.dark-mode span,
+body.dark-mode label,
+body.dark-mode strong,
+body.dark-mode b,
+body.dark-mode a,
+body.dark-mode td,
+body.dark-mode th,
+body.dark-mode div {
+    color: inherit;
+}
+
+/* 2. Paksa teks gelap degil dalam <main>, <header>, dan <footer> jadi cerah */
+body.dark-mode header,
+body.dark-mode main,
+body.dark-mode footer {
+    color: #f0f0eb !important;
+}
+
+body.dark-mode main p,
+body.dark-mode main li,
+body.dark-mode main td,
+body.dark-mode main .text-muted,
+body.dark-mode main .section-note,
+body.dark-mode main .section-subtitle {
+    color: #d1d5db !important;
+}
+
+body.dark-mode main th,
+body.dark-mode main h1,
+body.dark-mode main h2,
+body.dark-mode main h3,
+body.dark-mode main h4,
+body.dark-mode main h5,
+body.dark-mode main strong {
+    color: #f0f0eb !important;
+}
+
+/* 3. Semua jadual (table) */
+body.dark-mode table,
+body.dark-mode .table-wrapper {
+    background: #232528 !important;
+    border-color: #3b3e42 !important;
+}
+
+body.dark-mode thead tr,
+body.dark-mode th {
+    background: #2c2f33 !important;
+    color: #f0f0eb !important;
+    border-color: #46494f !important;
+}
+
+body.dark-mode tbody tr:nth-child(even) {
+    background: #1d1f22 !important;
+}
+
+/* 4. Semua jenis kad & kotak */
+body.dark-mode [class*="card"],
+body.dark-mode [class*="box"],
+body.dark-mode [class*="item"],
+body.dark-mode .commitment {
+    border-color: #3b3e42 !important;
+}
+
+/* 5. Kekalkan teks gelap HANYA pada lencana status cerah (Minor / Moderate / Major) */
+body.dark-mode .gap-minor,
+body.dark-mode .gap-moderate,
+body.dark-mode .gap-major,
+body.dark-mode .badge-minor,
+body.dark-mode .badge-moderate,
+body.dark-mode .badge-major,
+body.dark-mode td span[style*="background"] {
+    color: #18191b !important;
+}
+
+/* =========================================================
+   BETULKAN FOOTER & BULATAN EVIDENCE DI DARK MODE
+========================================================= */
+/* 1. Gelapkan Footer & cerahkan teksnya */
+body.dark-mode footer {
+    background: #121315 !important;
+    border-top: 1px solid #3b3e42 !important;
+    color: #d1d5db !important;
+}
+
+body.dark-mode footer p,
+body.dark-mode footer span,
+body.dark-mode footer a {
+    color: #b5b8bd !important;
+}
+
+/* 2. Bulatan ikon/nombor di sebelah kiri senarai Evidence */
+body.dark-mode .evidence-card [class*="num"],
+body.dark-mode .evidence-card [class*="icon"],
+body.dark-mode .resource-card [class*="num"],
+body.dark-mode .resource-card [class*="icon"],
+body.dark-mode .reference-item span:first-child,
+body.dark-mode .evidence-item span:first-child,
+body.dark-mode .resource-item span:first-child {
+    background: #1d6cb0 !important; /* Biru klasik */
+    color: #ffffff !important;      /* Teks/nombor putih */
+    border: none !important;
+}
+
+/* =========================================================
+   BETULKAN CAREER PROGRESSION & KOTAK GRC DI DARK MODE
+========================================================= */
+/* 1. Kotak Career Progression (Section B) */
+body.dark-mode .career-progression {
+    background: #1b1d20 !important;
+    border: 1px solid #3b3e42 !important;
+}
+
+body.dark-mode .career-progression h4 {
+    color: #60a5fa !important;
+}
+
+body.dark-mode .career-steps > div,
+body.dark-mode .career-steps .career-final {
+    background: #2c2f33 !important;
+    color: #f0f0eb !important;
+    border: 1px solid #46494f !important;
+}
+
+body.dark-mode .career-steps span {
+    color: #b5b8bd !important;
+}
+
+/* 2. Kotak Kesimpulan GRC (Section C) */
+body.dark-mode .sc-summary-card,
+body.dark-mode .sc-conclusion-card,
+body.dark-mode .grc-summary,
+body.dark-mode .sc-final-card {
+    background: #232528 !important;
+    border: 1px solid #3b3e42 !important;
+    border-left: 5px solid #3b82f6 !important;
+    color: #f0f0eb !important;
+}
+
+body.dark-mode .sc-summary-card p,
+body.dark-mode .sc-conclusion-card p,
+body.dark-mode .grc-summary p,
+body.dark-mode .sc-final-card p {
+    color: #d1d5db !important;
+}
+
+/* =========================================================
+   BETULKAN KOTAK FUTURE & KOTAK KESIMPULAN LAIN DI DARK MODE
+========================================================= */
+body.dark-mode .future-conclusion-card,
+body.dark-mode .future-summary-card,
+body.dark-mode .future-final-card,
+body.dark-mode .future-quote-card,
+body.dark-mode .future-banner,
+body.dark-mode [class*="conclusion"],
+body.dark-mode [class*="summary-card"] {
+    background: #232528 !important;
+    border: 1px solid #3b3e42 !important;
+    border-left: 5px solid #3b82f6 !important;
+    color: #f0f0eb !important;
+}
+
+body.dark-mode .future-conclusion-card p,
+body.dark-mode .future-summary-card p,
+body.dark-mode .future-final-card p,
+body.dark-mode .future-quote-card p,
+body.dark-mode [class*="conclusion"] p,
+body.dark-mode [class*="summary-card"] p {
+    color: #d1d5db !important;
+}
+
+/* =========================================================
+   BETULKAN HERO DI DARK MODE (KAD ROBOT, BUTANG & TAJUK)
+========================================================= */
+/* 1. Gelapkan kad robot di sebelah kanan */
+body.dark-mode .hero-card,
+body.dark-mode .hero-panel,
+body.dark-mode .security-panel,
+body.dark-mode .hero-visual {
+    background: #232528 !important;
+    border: 1px solid #3b3e42 !important;
+    color: #f0f0eb !important;
+}
+
+/* Cerahkan teks header kad robot & garis pemisah */
+body.dark-mode .hero-card-header,
+body.dark-mode .panel-header {
+    color: #d1d5db !important;
+    border-bottom-color: #46494f !important;
+}
+
+/* 2. Betulkan butang "Explore My Journey →" */
+body.dark-mode .btn.primary {
+    background: #1d6cb0 !important;
+    color: #ffffff !important;
+    border: 1px solid #1d6cb0 !important;
+}
+
+body.dark-mode .btn.primary:hover {
+    background: #2563eb !important;
+}
+
+/* 3. Kekalkan aksen biru pada "Building a Secure Future." */
+body.dark-mode .hero h1 span,
+body.dark-mode .hero .highlight,
+body.dark-mode .hero-title-accent {
+    color: #60a5fa !important;
+}
+
+/* 4. Kekalkan badge tag bawah robot (AUTHENTICATION, dll.) */
+body.dark-mode .hero-card .tags span,
+body.dark-mode .hero-panel .tags span {
+    background: #2d3035 !important;
+    color: #f0f0eb !important;
+    border: 1px solid #46494f !important;
+}
+
+/* =========================================================
+   RESPONSIVE LAYOUT: TABLET & MOBILE PHONE
+========================================================= */
+
+/* --- 1. TABLET (Skrin sederhana: 769px hingga 1024px) --- */
+@media (max-width: 1024px) {
+    .hero {
+        gap: 32px;
+        padding: 48px 5%;
+    }
+
+    .hero h1 {
+        font-size: 2.8rem;
+    }
+
+    .hero-visual,
+    .hero-card {
+        max-width: 340px;
+    }
+
+    .career-card {
+        grid-template-columns: 240px 1fr;
+    }
+
+    .sc-two-column {
+        gap: 20px;
+    }
+
+    .table-wrapper {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+}
+
+/* --- 2. MOBILE PHONE (Skrin kecil: 768px ke bawah) --- */
+@media (max-width: 768px) {
+    /* Header & Navbar */
+    header {
+        padding: 14px 5%;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .nav-links {
+        width: 100%;
+        justify-content: flex-start;
+        overflow-x: auto;
+        white-space: nowrap;
+        padding-bottom: 6px;
+        gap: 14px;
+    }
+
+    /* Hero: Tukar jadi 1 lajur (Teks atas, Robot bawah) */
+    .hero {
+        grid-template-columns: 1fr !important;
+        text-align: center;
+        padding: 36px 5%;
+        gap: 28px;
+    }
+
+    .hero h1 {
+        font-size: 2.2rem !important;
+        line-height: 1.15;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero-card,
+    .hero-visual {
+        margin: 0 auto;
+        width: 100%;
+        max-width: 320px;
+    }
+
+    /* Section B: Kad Kerjaya bertukar menegak (Gambar atas, Info bawah) */
+    .career-card {
+        grid-template-columns: 1fr !important;
+    }
+
+    .career-visual {
+        padding: 28px 20px !important;
+        border-right: none !important;
+        border-bottom: 1px solid var(--line);
+    }
+
+    .career-content {
+        padding: 24px 20px !important;
+    }
+
+    /* Career Progression: Susun langkah ke bawah */
+    .career-steps {
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 8px;
+    }
+
+    .career-steps span {
+        transform: rotate(90deg);
+        display: inline-block;
+        text-align: center;
+    }
+
+    /* Section C & lain-lain: 2 lajur jadi 1 lajur */
+    .sc-two-column,
+    .skills-grid,
+    .roadmap-grid {
+        grid-template-columns: 1fr !important;
+    }
+
+    /* Kad Reflection & Footer lebih selesa di telefon */
+    .reflection-card {
+        padding: 24px 20px !important;
+    }
+
+    .table-wrapper {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    table {
+        min-width: 600px;
+    }
+}
+
+/* =========================================================
+   FOOTER — CONTACT ME SECTION
+========================================================= */
+.footer-contact {
+    margin: 22px 0 18px;
+}
+
+.footer-contact-title {
+    font-size: 0.78rem !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.1em !important;
+    text-transform: uppercase;
+    color: #9ca3af !important;
+    margin-bottom: 10px !important;
+}
+
+.footer-contact-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.footer-contact-links a {
+    display: inline-block;
+    padding: 7px 18px;
+    border-radius: 999px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #f0f0eb !important;
+    border: 1px solid #4b5563;
+    background: transparent;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
+
+.footer-contact-links a:hover {
+    background: #1d6cb0;
+    border-color: #1d6cb0;
+    color: #ffffff !important;
+}
+/* Buang latar belakang putih pada bulatan tengah di Section C */
+/* Tukar '.grc-circle' kepada nama class sebenar bulatan putih anda jika berbeza */
+.grc-circle,
+.career-circle,
+.orbit-center,
+.hero-circle {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: visible;
+}
+
+/* Saiz dan posisi gambar robot transparent */
+.grc-robot-img {
+    width: 100%;
+    max-width: 220px; /* Ubah saiz ini jika nak lebih besar/kecil */
+    height: auto;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+    background: transparent !important;
+}
+/* Buang bulatan putih pada .sc-shield */
+.sc-shield {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: visible !important;
+}
+
+/* Pastikan robot transparent & saiz ngam di tengah orbit */
+.orbit-robot {
+    width: 100%;
+    max-width: 220px; /* Boleh ubah kecil/besar mengikut kesesuaian */
+    height: auto;
+    object-fit: contain;
+    display: block;
+    background: transparent !important;
+}
+.sc-shield {
+    position: absolute !important;
+    top: 50% !important;
+    left: 50% !important;
+    transform: translate(-50%, -50%) !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: visible !important;
+    z-index: 2;
+}
+
+.orbit-robot {
+    width: 220px; /* Ubah saiz mengikut kesesuaian */
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    background: transparent !important;
+}
+
+.sc-orbit {
+    display: none !important;
+}
+
+.sc-floating-icon {
+    display: none !important;
+}
+.orbit-robot {
+    width: 280px; /* Naikkan daripada 220px ke 280px atau 300px */
+    max-width: 100%;
+    height: auto;
+}
+
+/* Buang semua clipping / border-radius bulatan pada bekas & gambar robot */
+.sc-hero-visual,
+.sc-shield,
+.orbit-robot {
+    border-radius: 0 !important;
+    overflow: visible !important;
+    clip-path: none !important;
+    -webkit-mask-image: none !important;
+    mask-image: none !important;
+    border: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+}
+
+/* Buang sepenuhnya frame & bulatan putih pada robot hero */
+.hero-robot-wrap,
+.hero-robot-wrap::before,
+.hero-robot-wrap::after,
+.hero-robot {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    overflow: visible !important;
+    padding: 0 !important;
+}
+
+.hero-robot-wrap::before,
+.hero-robot-wrap::after {
+    display: none !important;
+    content: none !important;
+}
+
+/* Pastikan saiz & posisi robot kemas di tengah */
+.hero-robot-wrap {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 100% !important;
+    height: auto !important;
+}
+
+.hero-robot {
+    width: 260px !important; /* Ubah saiz ikut kesesuaian */
+    max-width: 100% !important;
+    height: auto !important;
+    object-fit: contain !important;
+    display: block !important;
+    margin: 0 auto !important;
+}
+
+/* Buang bulatan putih & border pada Section D */
+.future-main-icon,
+.future-main-icon::before,
+.future-main-icon::after {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    overflow: visible !important;
+    padding: 0 !important;
+}
+
+.future-main-icon {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: auto !important;
+    height: auto !important;
+}
+
+.future-robot {
+    width: 500px !important; /* Sebelum ni 300px — boleh ubah ke 380px, 420px atau 450px ikut kesesuaian */
+    max-width: none !important;
+    height: auto !important;
+    object-fit: contain !important;
+    display: block !important;
+}
+/* Buang bulatan putih & border pada Section G */
+.reflection-shield,
+.reflection-shield::before,
+.reflection-shield::after {
+    background: transparent !important;
+    background-color: transparent !important;
+    border: none !important;
+    outline: none !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    overflow: visible !important;
+    padding: 0 !important;
+}
+
+.reflection-shield {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: auto !important;
+    height: auto !important;
+}
+
+.reflection-robot {
+    width: 600px !important; /* Boleh ubah ke 340px / 380px kalau nak lebih besar */
+    max-width: none !important;
+    height: auto !important;
+    object-fit: contain !important;
+    display: block !important;
+}
+.cert-preview-grid {
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.cert-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.cert-thumb {
+    width: 100%;
+    height: 150px;
+    border-radius: 10px;
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    margin-bottom: 10px;
+}
+
+.cert-thumb iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    pointer-events: none; /* supaya klik tak tersekat dalam iframe */
+}
+
+.cert-card h3 {
+    font-size: 0.95rem;
+    margin-bottom: 12px;
+    flex-grow: 1; /* tolak butang View PDF ke bawah supaya semua selari */
+}
+
+.cert-card .dean-full-btn {
+    display: block;
+    text-align: center;
+    text-decoration: none;
+}
+
+/* ==========================================
+   RESUME & CERTIFICATIONS FAN PREVIEW
+   ========================================== */
+.resume-fan-wrap {
+    position: relative;
+    padding: 0;
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.fan-item {
+    position: absolute;
+    width: 44%;
+    height: 82%;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #ffffff;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.16);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.fan-item img,
+.fan-item iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+    object-fit: cover;
+    object-position: top;
+    pointer-events: none;
+    display: block;
+}
+
+.fan-left {
+    left: 10%;
+    transform: rotate(-10deg) translateY(4px);
+    z-index: 1;
+}
+
+.fan-right {
+    right: 10%;
+    transform: rotate(10deg) translateY(4px);
+    z-index: 1;
+}
+
+.fan-center {
+    width: 48%;
+    height: 88%;
+    transform: rotate(0deg);
+    z-index: 2;
+}
+
+/* Efek kembang sikit bila hover */
+.resume-fan-wrap:hover .fan-left {
+    transform: rotate(-14deg) translate(-6px, 2px);
+}
+
+.resume-fan-wrap:hover .fan-right {
+    transform: rotate(14deg) translate(6px, 2px);
+}
+
+.fan-badge {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    z-index: 3;
+    background: #1f2421;
+    color: #ffffff;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    padding: 4px 10px;
+    border-radius: 999px;
+}
+
+button.dean-full-btn {
+    width: 100%;
+    border: none;
+    display: block;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+/* Besarkan gambar robot */
+.hero-card img {
+    width: 300px;       /* Ubah nilai ini mengikut kesesuaian */
+    max-width: none;
+    height: auto;
+    margin: 10px auto;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+/* Bonus: Efek zoom sikit bila hover */
+.hero-card img:hover {
+    transform: scale(1.05);
+}
